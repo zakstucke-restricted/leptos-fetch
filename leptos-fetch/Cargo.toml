@@ -46,6 +46,6 @@ gloo-timers.workspace = true
 any_spawner = { workspace = true, features = ["tokio"] }
 codee = { workspace = true, features = ["msgpack_serde"] }
 hydration_context.workspace = true
-rstest = "0.26"
+rstest = "0.29.1"
 tokio.workspace = true
 parking_lot = { workspace = true, features = ["deadlock_detection"] }

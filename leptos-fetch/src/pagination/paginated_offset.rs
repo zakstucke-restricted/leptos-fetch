@@ -702,7 +702,7 @@ mod tests {
 
                         // Return different data based on version
                         let items: Vec<String> = (offset_usize..offset_usize + page_size)
-                            .map(|i| format!("{}_v{}_{}", key, current_version, i))
+                            .map(|i| format!("{key}_v{current_version}_{i}"))
                             .collect();
 
                         (items, Some(30))
@@ -992,7 +992,7 @@ mod tests {
 
                         let offset_usize = offset as usize;
                         let items: Vec<String> = (offset_usize..offset_usize + page_size)
-                            .map(|i| format!("{}_{}", key, i))
+                            .map(|i| format!("{key}_{i}"))
                             .collect();
                         (items, Some(30))
                     }

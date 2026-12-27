@@ -4,6 +4,8 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+- Update internal timer and test dependencies while preserving the Rust 1.88 minimum.
+
 - Refresh locked dependencies.
 - Update build tooling and pin CI actions and dependencies to commit hashes.
 

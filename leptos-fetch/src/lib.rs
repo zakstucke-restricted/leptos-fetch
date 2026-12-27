@@ -927,6 +927,7 @@ mod test {
     #[rstest]
     #[tokio::test]
     async fn test_drop_semantics(#[values(false, true)] local: bool) {
+        _ = Executor::init_tokio();
         tokio::task::LocalSet::new()
             .run_until(async move {
                 let owner = Owner::default();

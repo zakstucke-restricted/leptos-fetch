@@ -697,7 +697,7 @@ mod tests {
 
                         // Return different data based on version
                         let items: Vec<String> = (offset..offset + page_size)
-                            .map(|i| format!("{}_v{}_{}", key, current_version, i))
+                            .map(|i| format!("{key}_v{current_version}_{i}"))
                             .collect();
 
                         let next = if offset + page_size < 30 {
@@ -1002,8 +1002,7 @@ mod tests {
                         call_count.fetch_add(1, Ordering::Relaxed);
 
                         let offset = continuation.unwrap_or(0);
-                        let items: Vec<String> =
-                            (offset..offset + page_size).map(|i| format!("{}_{}", key, i)).collect();
+                        let items: Vec<String> = (offset..offset + page_size).map(|i| format!("{key}_{i}")).collect();
                         let next = if offset + page_size < 30 {
                             Some(offset + page_size)
                         } else {
